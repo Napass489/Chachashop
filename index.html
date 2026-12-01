@@ -285,32 +285,32 @@
   <!-- TOP NAVIGATION HEADER                                                 -->
   <!-- ===================================================================== -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-blush-border/80">
-    <div class="max-w-5xl mx-auto px-3 sm:px-6 min-h-[72px] sm:min-h-[82px] py-2 flex items-center justify-between gap-2 sm:gap-4">
+    <div class="max-w-5xl mx-auto px-3 sm:px-6 min-h-[68px] sm:min-h-[82px] py-2 flex items-center justify-between gap-2 sm:gap-4">
       <!-- โลโก้ซ้าย: โลโก้วิทยาลัย + ChaCha shop (บน) X (กลาง) วิทยาลัยเทคโนโลยีชลบุรี (ล่าง) -->
       <button
         onclick="navigateToHome()"
-        class="flex items-center gap-2 sm:gap-2.5 group focus:outline-none cursor-pointer btn-bounce min-w-0 shrink-0"
+        class="flex items-center gap-2 sm:gap-2.5 group focus:outline-none cursor-pointer btn-bounce min-w-0 shrink"
         aria-label="กลับสู่หน้าแรก ChaCha shop x วิทยาลัยเทคโนโลยีชลบุรี"
       >
         <img
           src="https://i.postimg.cc/4dYd6RJ8/IMG-9805.jpg"
           onerror="this.onerror=null;this.src='https://placehold.co/88x88/A80D23/FFFFFF?text=CTC';"
           alt="โลโก้วิทยาลัยเทคโนโลยีชลบุรี"
-          class="w-11 h-11 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-xl sm:rounded-2xl object-cover border-2 border-crimson-200 bg-white p-0.5 shadow-xs transition-transform group-hover:scale-105 shrink-0"
+          class="w-10 h-10 sm:w-12 sm:h-12 lg:w-14 lg:h-14 rounded-xl sm:rounded-2xl object-cover border-2 border-crimson-200 bg-white p-0.5 shadow-xs transition-transform group-hover:scale-105 shrink-0"
         />
         <div class="flex flex-col items-center text-center leading-none min-w-0">
-          <span class="text-sm sm:text-[15px] lg:text-base font-extrabold tracking-tight text-crimson-600 truncate">
+          <span class="text-[13px] sm:text-[15px] lg:text-base font-extrabold tracking-tight text-crimson-600 truncate">
             ChaCha shop
           </span>
           <span class="my-0.5 flex items-center justify-center gap-1.5 w-full">
-            <span class="h-[1px] w-4 sm:w-5 bg-crimson-200"></span>
-            <span class="text-[10px] sm:text-[11px] font-black text-crimson-600 leading-none">X</span>
-            <span class="h-[1px] w-4 sm:w-5 bg-crimson-200"></span>
+            <span class="h-[1px] w-3.5 sm:w-5 bg-crimson-200"></span>
+            <span class="text-[9.5px] sm:text-[11px] font-black text-crimson-600 leading-none">X</span>
+            <span class="h-[1px] w-3.5 sm:w-5 bg-crimson-200"></span>
           </span>
-          <span class="text-[10px] sm:text-[11px] lg:text-xs font-extrabold text-crimson-900 leading-tight truncate max-w-[145px] sm:max-w-[165px] lg:max-w-none">
+          <span class="text-[9.5px] sm:text-[11px] lg:text-xs font-extrabold text-crimson-900 leading-tight truncate max-w-[125px] sm:max-w-[165px] lg:max-w-none">
             วิทยาลัยเทคโนโลยีชลบุรี
           </span>
-          <span class="text-[8.5px] sm:text-[9px] lg:text-[10px] font-semibold text-crimson-900/60 leading-tight truncate max-w-[145px] sm:max-w-[165px] lg:max-w-none">
+          <span class="text-[8px] sm:text-[9px] lg:text-[10px] font-semibold text-crimson-900/60 leading-tight truncate max-w-[125px] sm:max-w-[165px] lg:max-w-none">
             Chonburi Technological College
           </span>
         </div>
@@ -352,7 +352,7 @@
       </nav>
 
       <!-- ปุ่มด้านขวา: ค้นหา + ตะกร้าสินค้า + Hamburger (Mobile) -->
-      <div class="flex items-center gap-1.5 sm:gap-2.5">
+      <div class="flex items-center gap-1 sm:gap-2.5 shrink-0">
         <!-- ปุ่มติดตามคำสั่งซื้อ (แสดงบนมือถือเป็นไอคอนลัด) -->
         <button
           onclick="openTrackingModal()"
@@ -472,28 +472,28 @@
   <!-- ===================================================================== -->
   <!-- MAIN CONTENT CONTAINER                                                -->
   <!-- ===================================================================== -->
-  <main class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-7">
+  <main class="flex-1 w-full max-w-5xl mx-auto px-3.5 sm:px-6 py-4 sm:py-7">
 
     <!-- =================================================================== -->
     <!-- SECTION 1: CUSTOMER STOREFRONT — HOME VIEW (หน้าแรกตามภาพต้นแบบ)      -->
     <!-- =================================================================== -->
-    <section id="view-home" class="space-y-5 sm:space-y-6">
+    <section id="view-home" class="space-y-4 sm:space-y-6">
 
       <!-- 1.1 HERO BANNER: ย้ายหัวข้อ คำโปรย และปุ่มลัดขึ้นไปวางในพื้นที่ว่างฝั่งซ้ายของภาพแบนเนอร์ -->
       <div class="relative overflow-hidden rounded-2xl sm:rounded-3xl hero-holiday-bg border border-crimson-200/70 shadow-soft">
-        <div class="relative w-full min-h-[215px] sm:min-h-[300px] md:min-h-[360px] bg-blush-card overflow-hidden">
+        <div class="relative w-full min-h-[235px] sm:min-h-[300px] md:min-h-[360px] bg-blush-card overflow-hidden">
           <!-- ภาพแบนเนอร์หลัก (ยึดขอบขวาไว้เพื่อไม่ให้ตัวการ์ตูนฝั่งขวาถูกตัดบนจอมือถือ) -->
           <img
             src="https://i.postimg.cc/wBfqJ27m/5F533617-3971-46AD-B70E-FE42F99CA025.png"
             onerror="this.onerror=null;this.src='https://placehold.co/1200x420/FCEBEF/A80D23?text=ChaCha+Shop+Holiday+Banner';"
             alt="ChaCha Shop Banner"
-            class="w-full h-full min-h-[215px] sm:min-h-[300px] md:min-h-[360px] max-h-[400px] object-cover object-right block"
+            class="w-full h-full min-h-[235px] sm:min-h-[300px] md:min-h-[360px] max-h-[400px] object-cover object-right block"
           />
           <!-- ไล่เฉดชมพูอ่อนจางๆ เฉพาะฝั่งซ้ายเพื่อให้ข้อความอ่านง่ายโดยไม่บังตัวการ์ตูนฝั่งขวา -->
-          <div class="pointer-events-none absolute inset-y-0 left-0 w-[66%] sm:w-[58%] bg-gradient-to-r from-[#FCEBEF]/85 via-[#FCEBEF]/50 to-transparent"></div>
+          <div class="pointer-events-none absolute inset-y-0 left-0 w-[72%] sm:w-[58%] bg-gradient-to-r from-[#FCEBEF]/90 via-[#FCEBEF]/55 to-transparent"></div>
 
           <!-- กล่องข้อความหัวข้อ คำโปรย และปุ่มลัด วางในพื้นที่ว่างฝั่งซ้ายของแบนเนอร์ -->
-          <div class="absolute inset-y-0 left-0 w-[62%] sm:w-[56%] p-3.5 sm:p-6 md:p-8 flex flex-col justify-center gap-2 sm:gap-3.5 z-10">
+          <div class="absolute inset-y-0 left-0 w-[68%] sm:w-[56%] p-3.5 sm:p-6 md:p-8 flex flex-col justify-center gap-2 sm:gap-3.5 z-10">
             <!-- บับเบิลต้อนรับขนาดกะทัดรัด -->
             <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full bg-white/92 backdrop-blur-xs text-crimson-600 text-[10px] sm:text-xs font-extrabold shadow-xs w-fit max-w-full animate-bubble">
               <span class="shrink-0">🎄</span>
@@ -502,7 +502,7 @@
 
             <!-- หัวข้อและคำโปรย (เชื่อมต่อกับการตั้งค่าหลังบ้าน Demo) -->
             <div class="min-w-0">
-              <h1 id="heroTitleDisplay" class="text-base sm:text-2xl md:text-3xl font-extrabold text-crimson-600 leading-[1.18] tracking-tight drop-shadow-[0_1px_2px_rgba(255,255,255,0.95)]">
+              <h1 id="heroTitleDisplay" class="text-[15px] sm:text-2xl md:text-3xl font-extrabold text-crimson-600 leading-[1.2] tracking-tight drop-shadow-[0_1px_2px_rgba(255,255,255,0.95)]">
                 ChaCha shop<br />× วิทยาลัยเทคโนโลยีชลบุรี
               </h1>
               <p id="heroSubtitleDisplay" class="mt-1 sm:mt-1.5 text-[10.5px] sm:text-xs md:text-sm font-bold text-crimson-900/90 leading-snug line-clamp-2 sm:line-clamp-none drop-shadow-[0_1px_1px_rgba(255,255,255,0.9)]">
@@ -514,14 +514,14 @@
             <div class="flex flex-wrap items-center gap-1.5 sm:gap-2.5 pt-0.5">
               <button
                 onclick="scrollToCatalog()"
-                class="btn-bounce inline-flex items-center gap-1 px-3 py-1.5 sm:px-4 sm:py-2.5 rounded-full bg-crimson-600 hover:bg-crimson-700 text-white text-[10.5px] sm:text-xs md:text-sm font-bold shadow-md cursor-pointer"
+                class="btn-bounce inline-flex items-center gap-1 px-3 py-1.5 sm:px-4 sm:py-2.5 rounded-full bg-crimson-600 hover:bg-crimson-700 text-white text-[10.5px] sm:text-xs md:text-sm font-bold shadow-md cursor-pointer whitespace-nowrap"
               >
                 <span>🎁 จิ้มเลือกสินค้าเลย</span>
                 <span aria-hidden="true">↓</span>
               </button>
               <button
                 onclick="openTrackingModal()"
-                class="btn-bounce inline-flex items-center gap-1 px-2.5 py-1.5 sm:px-3.5 sm:py-2.5 rounded-full bg-white/95 hover:bg-blush-card text-crimson-700 border border-crimson-200 text-[10.5px] sm:text-xs md:text-sm font-bold shadow-sm cursor-pointer"
+                class="btn-bounce inline-flex items-center gap-1 px-2.5 py-1.5 sm:px-3.5 sm:py-2.5 rounded-full bg-white/95 hover:bg-blush-card text-crimson-700 border border-crimson-200 text-[10.5px] sm:text-xs md:text-sm font-bold shadow-sm cursor-pointer whitespace-nowrap"
               >
                 <span>📦 ติดตามออเดอร์</span>
               </button>
@@ -531,82 +531,78 @@
       </div>
 
       <!-- 1.2 KPI STATS ROW (3 การ์ดสีชมพูอ่อนตรงตามภาพต้นแบบทั้ง Mobile และ Desktop) -->
-      <div class="grid grid-cols-3 gap-2.5 sm:gap-5">
+      <div class="grid grid-cols-3 gap-2 sm:gap-5">
         <!-- การ์ด 1: Web visits -->
-        <div class="rounded-2xl bg-blush-card p-3 sm:p-5 flex flex-col justify-center items-center sm:items-start text-center sm:text-left transition hover:bg-blush-hover/70">
+        <div class="rounded-2xl bg-blush-card p-2.5 sm:p-5 flex flex-col justify-center items-center sm:items-start text-center sm:text-left transition hover:bg-blush-hover/70 min-w-0">
           <div class="flex flex-col sm:flex-row items-center gap-1 sm:gap-2.5 text-crimson-900">
             <!-- ไอคอนดวงตาสีแดง -->
-            <svg class="w-5 h-5 sm:w-6 sm:h-6 text-crimson-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <svg class="w-4 h-4 sm:w-6 sm:h-6 text-crimson-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
               <path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z" />
               <circle cx="12" cy="12" r="3" fill="currentColor" />
             </svg>
-            <span class="text-[11px] sm:text-sm font-semibold text-crimson-900/90 leading-tight">Web visits</span>
+            <span class="text-[10.5px] sm:text-sm font-semibold text-crimson-900/90 leading-tight">Web visits</span>
           </div>
-          <p id="statVisits" class="mt-1 sm:mt-2 text-base sm:text-3xl font-extrabold text-crimson-700 tracking-tight">
+          <p id="statVisits" class="mt-1 sm:mt-2 text-[15px] sm:text-3xl font-extrabold text-crimson-700 tracking-tight truncate max-w-full">
             12,480
           </p>
         </div>
 
         <!-- การ์ด 2: Total orders -->
-        <div class="rounded-2xl bg-blush-card p-3 sm:p-5 flex flex-col justify-center items-center sm:items-start text-center sm:text-left transition hover:bg-blush-hover/70">
+        <div class="rounded-2xl bg-blush-card p-2.5 sm:p-5 flex flex-col justify-center items-center sm:items-start text-center sm:text-left transition hover:bg-blush-hover/70 min-w-0">
           <div class="flex flex-col sm:flex-row items-center gap-1 sm:gap-2.5 text-crimson-900">
             <!-- ไอคอนรถเข็นสีแดง -->
-            <svg class="w-5 h-5 sm:w-6 sm:h-6 text-crimson-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <svg class="w-4 h-4 sm:w-6 sm:h-6 text-crimson-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 4h2l2.4 11.2a1.5 1.5 0 001.5 1.2h8.8a1.5 1.5 0 001.4-1.1L21 7.5H6.2" />
               <circle cx="9.5" cy="20" r="1.4" fill="currentColor" />
               <circle cx="17.5" cy="20" r="1.4" fill="currentColor" />
             </svg>
-            <span class="text-[11px] sm:text-sm font-semibold text-crimson-900/90 leading-tight">Total orders</span>
+            <span class="text-[10.5px] sm:text-sm font-semibold text-crimson-900/90 leading-tight">Total orders</span>
           </div>
-          <p id="statOrders" class="mt-1 sm:mt-2 text-base sm:text-3xl font-extrabold text-crimson-700 tracking-tight">
+          <p id="statOrders" class="mt-1 sm:mt-2 text-[15px] sm:text-3xl font-extrabold text-crimson-700 tracking-tight truncate max-w-full">
             1,286
           </p>
         </div>
 
         <!-- การ์ด 3: Total sales -->
-        <div class="rounded-2xl bg-blush-card p-3 sm:p-5 flex flex-col justify-center items-center sm:items-start text-center sm:text-left transition hover:bg-blush-hover/70">
+        <div class="rounded-2xl bg-blush-card p-2.5 sm:p-5 flex flex-col justify-center items-center sm:items-start text-center sm:text-left transition hover:bg-blush-hover/70 min-w-0">
           <div class="flex flex-col sm:flex-row items-center gap-1 sm:gap-2.5 text-crimson-900">
             <!-- สัญลักษณ์สกุลเงินบาท ฿ สีแดง -->
-            <span class="w-5 h-5 sm:w-6 sm:h-6 inline-flex items-center justify-center text-lg sm:text-2xl font-extrabold text-crimson-600 leading-none shrink-0">฿</span>
-            <span class="text-[11px] sm:text-sm font-semibold text-crimson-900/90 leading-tight">Total sales</span>
+            <span class="w-4 h-4 sm:w-6 sm:h-6 inline-flex items-center justify-center text-base sm:text-2xl font-extrabold text-crimson-600 leading-none shrink-0">฿</span>
+            <span class="text-[10.5px] sm:text-sm font-semibold text-crimson-900/90 leading-tight">Total sales</span>
           </div>
-          <p id="statSales" class="mt-1 sm:mt-2 text-base sm:text-3xl font-extrabold text-crimson-700 tracking-tight">
+          <p id="statSales" class="mt-1 sm:mt-2 text-[15px] sm:text-3xl font-extrabold text-crimson-700 tracking-tight truncate max-w-full">
             ฿128,600
           </p>
         </div>
       </div>
 
-      <!-- 1.3 LOWER GRID: Categories (ซ้าย — แสดงหมวดหมู่สินค้าและราคาตามรายการที่กำหนด) + Recent orders (ขวา) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 sm:gap-6 items-start">
+      <!-- 1.3 LOWER SECTION: หมวดหมู่สินค้าเรียงแนวนอนด้านบน + Recent orders อยู่ด้านล่างเต็มความกว้าง -->
+      <div class="space-y-5 sm:space-y-6">
 
-        <!-- กล่องซ้าย: Categories (ปรับดีไซน์ให้สะอาด เป็นระเบียบ ไม่เบียดกัน) -->
-        <div id="homeCategoriesSection" class="rounded-2xl sm:rounded-3xl bg-white border border-blush-border p-4 sm:p-5 shadow-card space-y-3.5">
-          <div class="flex items-start justify-between gap-3">
-            <div class="min-w-0">
-              <div class="flex items-center gap-2">
-                <span class="w-1.5 h-5 rounded-full bg-crimson-600 shrink-0"></span>
-                <h2 class="text-base sm:text-lg font-extrabold text-crimson-700 tracking-tight">หมวดหมู่สินค้า</h2>
-              </div>
-              <p class="text-[11px] sm:text-xs font-medium text-crimson-900/55 mt-0.5 pl-3.5">
-                เลือกหมวดหมู่หรือจิ้มแอปเพื่อดูแพ็กเกจทั้งหมด
-              </p>
+        <!-- กล่องบน: หมวดหมู่สินค้า (ดีไซน์มินิมอล กะทัดรัด น่ารัก) -->
+        <div id="homeCategoriesSection" class="rounded-2xl sm:rounded-3xl bg-white border border-blush-border/90 p-3.5 sm:p-4 shadow-card space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="w-2 h-2 rounded-full bg-crimson-600 shrink-0"></span>
+              <h2 class="text-sm sm:text-base font-extrabold text-crimson-700 tracking-tight truncate">หมวดหมู่สินค้า</h2>
+              <span class="hidden sm:inline text-[11px] font-medium text-crimson-900/45 truncate">• จิ้มเลือกแอปที่สนใจได้เลย</span>
             </div>
             <button
               onclick="navigateToCategory('All')"
-              class="btn-bounce shrink-0 text-[11px] sm:text-xs font-extrabold text-crimson-600 bg-blush-card hover:bg-crimson-600 hover:text-white border border-blush-border px-3 py-1.5 rounded-full transition cursor-pointer"
+              class="btn-bounce shrink-0 text-[11px] font-bold text-crimson-600 hover:text-white bg-blush-card/80 hover:bg-crimson-600 px-2.5 py-1 rounded-full transition cursor-pointer"
             >
               ดูทั้งหมด →
             </button>
           </div>
 
-          <!-- แถบกรองหมวดหมู่แบบห่อบรรทัดสวยงาม (ไม่ถูกตัดขอบ) -->
+          <!-- แถบกรองหมวดหมู่ขนาดเล็กมินิมอล -->
           <div id="homeCategoryFilterPills" class="flex flex-wrap items-center gap-1.5"></div>
 
-          <!-- การ์ดหมวดหมู่สินค้า (Render แบบ Dynamic จาก state.apps) -->
-          <div id="homeCategoriesGrid" class="grid grid-cols-2 gap-2.5 sm:gap-3"></div>
+          <!-- การ์ดหมวดหมู่สินค้าขนาดเล็กน่ารัก เรียงแนวนอน (มือถือ 2 คอลัมน์ / iPad-คอมพิวเตอร์ 4 คอลัมน์) -->
+          <div id="homeCategoriesGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2 sm:gap-2.5"></div>
         </div>
 
-        <!-- กล่องขวา: Recent orders (การ์ดสีขาวขอบบาง แสดงรายการสั่งซื้อล่าสุด) -->
+        <!-- กล่องล่าง: Recent orders (รายการคำสั่งซื้อล่าสุดอยู่ด้านล่างเต็มความกว้าง) -->
         <div class="rounded-2xl sm:rounded-3xl bg-white border border-blush-border p-5 sm:p-6 shadow-card">
           <div class="flex items-center justify-between mb-3 sm:mb-4">
             <h2 class="text-lg sm:text-xl font-extrabold text-crimson-600">Recent orders</h2>
@@ -678,56 +674,56 @@
     <!-- =================================================================== -->
     <!-- SECTION 3: BACKOFFICE / ADMIN SYSTEM (ระบบหลังบ้าน - DEMO MODE)      -->
     <!-- =================================================================== -->
-    <section id="view-admin" class="hidden space-y-6">
+    <section id="view-admin" class="hidden space-y-5 sm:space-y-6">
 
-      <!-- แถบหัวข้อหลังบ้าน + ปุ่มกลับหน้าร้าน + ปุ่มรีเซ็ตข้อมูล -->
-      <div class="rounded-2xl sm:rounded-3xl bg-blush-card border border-crimson-200/70 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
+      <!-- แถบหัวข้อหลังบ้าน + ปุ่มกลับหน้าร้าน + ปุ่มรีเซ็ตข้อมูล (จัดเรียงเป็นระเบียบไม่เบียดบนมือถือ) -->
+      <div class="rounded-2xl sm:rounded-3xl bg-blush-card border border-crimson-200/70 p-4 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div class="space-y-1.5">
           <div class="flex items-center gap-2 flex-wrap">
-            <h1 class="text-xl sm:text-2xl font-extrabold text-crimson-700">ระบบจัดการหลังบ้าน (Backoffice)</h1>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-300 text-crimson-900">
+            <h1 class="text-lg sm:text-2xl font-extrabold text-crimson-700">ระบบจัดการหลังบ้าน (Backoffice)</h1>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-300 text-crimson-900">
               DEMO ONLY • ไม่ได้เชื่อมฐานข้อมูล
             </span>
           </div>
-          <p class="text-xs sm:text-sm text-crimson-900/75 mt-1">
+          <p class="text-xs sm:text-sm text-crimson-900/75 leading-relaxed">
             ทดลองเพิ่ม/แก้ไขสินค้า จัดการคำสั่งซื้อ และปรับข้อความแบนเนอร์ได้ทันที การเปลี่ยนแปลงจะแสดงผลบนหน้าร้านแบบชั่วคราวในเบราว์เซอร์นี้
           </p>
         </div>
-        <div class="flex flex-wrap items-center gap-2 shrink-0">
+        <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 sm:gap-2.5 w-full lg:w-auto shrink-0">
           <button
             onclick="openConfirmResetModal()"
-            class="px-3.5 py-2 rounded-xl bg-white border border-crimson-200 text-crimson-700 hover:bg-crimson-50 text-xs sm:text-sm font-bold transition cursor-pointer"
+            class="btn-bounce px-3.5 py-2.5 rounded-xl bg-white border border-crimson-200 text-crimson-700 hover:bg-crimson-50 text-xs sm:text-sm font-bold transition cursor-pointer text-center"
           >
             ↺ รีเซ็ตข้อมูลตัวอย่าง
           </button>
           <button
             onclick="logoutAdmin()"
-            class="px-3.5 py-2 rounded-xl bg-crimson-900/10 hover:bg-crimson-900/20 text-crimson-900 text-xs sm:text-sm font-bold transition cursor-pointer"
+            class="btn-bounce px-3.5 py-2.5 rounded-xl bg-crimson-900/10 hover:bg-crimson-900/20 text-crimson-900 text-xs sm:text-sm font-bold transition cursor-pointer text-center"
           >
             🚪 ออกจากระบบ
           </button>
           <button
             onclick="switchToStorefront()"
-            class="px-4 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer"
+            class="btn-bounce col-span-2 sm:col-span-1 px-4 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs sm:text-sm font-bold shadow-sm transition cursor-pointer text-center"
           >
             ← กลับไปหน้าร้านลูกค้า
           </button>
         </div>
       </div>
 
-      <!-- แท็บเมนูย่อยของหลังบ้าน -->
-      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar border-b border-blush-border pb-3">
-        <button onclick="setAdminTab('overview')" data-admin-tab="overview" class="admin-tab-btn px-4 py-2 rounded-full text-sm font-bold transition whitespace-nowrap cursor-pointer">
+      <!-- แท็บเมนูย่อยของหลังบ้าน (จัดเรียงเป็นตาราง 2x2 บนมือถือ และแถวเดียวบนจอใหญ่ ไม่เบียดไม่ล้น) -->
+      <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 sm:gap-2.5 border-b border-blush-border pb-4">
+        <button onclick="setAdminTab('overview')" data-admin-tab="overview" class="admin-tab-btn px-3.5 sm:px-4 py-2.5 rounded-2xl sm:rounded-full text-xs sm:text-sm font-bold transition text-center cursor-pointer">
           📊 ภาพรวม (Overview)
         </button>
-        <button onclick="setAdminTab('apps')" data-admin-tab="apps" class="admin-tab-btn px-4 py-2 rounded-full text-sm font-bold transition whitespace-nowrap cursor-pointer">
+        <button onclick="setAdminTab('apps')" data-admin-tab="apps" class="admin-tab-btn px-3.5 sm:px-4 py-2.5 rounded-2xl sm:rounded-full text-xs sm:text-sm font-bold transition text-center cursor-pointer">
           📱 จัดการแอป/สินค้า
         </button>
-        <button onclick="setAdminTab('orders')" data-admin-tab="orders" class="admin-tab-btn px-4 py-2 rounded-full text-sm font-bold transition whitespace-nowrap cursor-pointer">
+        <button onclick="setAdminTab('orders')" data-admin-tab="orders" class="admin-tab-btn px-3.5 sm:px-4 py-2.5 rounded-2xl sm:rounded-full text-xs sm:text-sm font-bold transition text-center cursor-pointer">
           🧾 จัดการคำสั่งซื้อ
         </button>
-        <button onclick="setAdminTab('settings')" data-admin-tab="settings" class="admin-tab-btn px-4 py-2 rounded-full text-sm font-bold transition whitespace-nowrap cursor-pointer">
-          ⚙️ ตั้งค่าหน้าร้าน & สถานะฐานข้อมูล
+        <button onclick="setAdminTab('settings')" data-admin-tab="settings" class="admin-tab-btn px-3.5 sm:px-4 py-2.5 rounded-2xl sm:rounded-full text-xs sm:text-sm font-bold transition text-center cursor-pointer">
+          ⚙️ ตั้งค่าหน้าร้าน
         </button>
       </div>
 
@@ -736,20 +732,20 @@
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4" id="adminKpiCards"></div>
 
         <!-- กล่องแยกข้อมูลตัวอย่าง (Mock) vs ข้อมูลที่สร้างในเซสชันนี้ -->
-        <div class="rounded-2xl bg-white border border-blush-border p-5 shadow-card space-y-3">
+        <div class="rounded-2xl bg-white border border-blush-border p-4 sm:p-5 shadow-card space-y-3">
           <h3 class="font-extrabold text-crimson-700 text-base">สถานะการแยกข้อมูล (Data Separation)</h3>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
             <div class="rounded-xl bg-crimson-50/70 border border-blush-border p-4">
-              <div class="flex items-center justify-between">
-                <span class="font-bold text-crimson-900">1. ข้อมูลตัวอย่างเริ่มต้น (Mock Seed Data)</span>
-                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-white text-crimson-600 border border-blush-border">Mock</span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-crimson-900 text-xs sm:text-sm">1. ข้อมูลตัวอย่างเริ่มต้น (Mock Seed Data)</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-white text-crimson-600 border border-blush-border shrink-0">Mock</span>
               </div>
               <p class="text-xs text-crimson-900/70 mt-1.5" id="summaryMockCounts">-</p>
             </div>
             <div class="rounded-xl bg-amber-50/70 border border-amber-200 p-4">
-              <div class="flex items-center justify-between">
-                <span class="font-bold text-amber-900">2. ข้อมูลทดสอบที่เพิ่มในเซสชันนี้ (Local Demo)</span>
-                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-200 text-amber-900">ชั่วคราว</span>
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-amber-900 text-xs sm:text-sm">2. ข้อมูลทดสอบที่เพิ่มในเซสชันนี้ (Local Demo)</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-200 text-amber-900 shrink-0">ชั่วคราว</span>
               </div>
               <p class="text-xs text-amber-900/80 mt-1.5" id="summarySessionCounts">-</p>
             </div>
@@ -760,23 +756,23 @@
       <!-- ADMIN TAB 2: MANAGE APPS -->
       <div id="admin-tab-apps" class="hidden space-y-5">
         <!-- กล่องจัดการหมวดหมู่สินค้า (เพิ่ม / ลบหมวดหมู่ได้เอง) -->
-        <div class="rounded-2xl bg-white border border-blush-border p-4 sm:p-5 shadow-card space-y-3.5">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div>
+        <div class="rounded-2xl bg-white border border-blush-border p-4 sm:p-5 shadow-card space-y-4">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+            <div class="space-y-0.5">
               <h2 class="text-base sm:text-lg font-extrabold text-crimson-700">🏷️ จัดการหมวดหมู่สินค้า (เพิ่ม / ลบได้)</h2>
               <p class="text-xs text-crimson-900/65">หมวดหมู่ที่เพิ่มหรือลบจะอัปเดตทั้งในหน้าร้านลูกค้าและตัวเลือกตอนสร้าง/แก้ไขสินค้าทันที (Demo)</p>
             </div>
-            <form onsubmit="addAdminCategory(event)" class="flex items-center gap-2 w-full sm:w-auto">
+            <form onsubmit="addAdminCategory(event)" class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 w-full md:w-auto">
               <input
                 id="newCategoryNameInput"
                 type="text"
                 required
                 placeholder="ชื่อหมวดหมู่ใหม่ เช่น เกม, VPN..."
-                class="flex-1 sm:w-52 px-3.5 py-2 rounded-xl border border-blush-border text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-crimson-500"
+                class="flex-1 sm:w-56 px-3.5 py-2.5 rounded-xl border border-blush-border text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-crimson-500"
               />
               <button
                 type="submit"
-                class="btn-bounce shrink-0 px-4 py-2 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs sm:text-sm font-bold shadow-xs cursor-pointer"
+                class="btn-bounce shrink-0 px-4 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-xs sm:text-sm font-bold shadow-xs cursor-pointer"
               >
                 ＋ เพิ่มหมวดหมู่
               </button>
@@ -785,20 +781,24 @@
           <div id="adminCategoriesList" class="flex flex-wrap gap-2"></div>
         </div>
 
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
           <div>
-            <h2 class="text-lg font-extrabold text-crimson-700">รายการแอปทั้งหมดในระบบ Demo</h2>
+            <h2 class="text-base sm:text-lg font-extrabold text-crimson-700">รายการแอปทั้งหมดในระบบ Demo</h2>
             <p class="text-xs text-crimson-900/65">เพิ่ม แก้ไข หรือลบรายการแอปได้ทันที (แสดงผลบนหน้าร้านทันทีโดยไม่เชื่อมฐานข้อมูลจริง)</p>
           </div>
           <button
             onclick="openAppFormModal()"
-            class="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-sm font-bold shadow-sm transition cursor-pointer"
+            class="btn-bounce w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white text-sm font-bold shadow-sm transition cursor-pointer"
           >
             <span>＋ เพิ่มแอปใหม่ (Demo)</span>
           </button>
         </div>
 
-        <div class="rounded-2xl bg-white border border-blush-border overflow-hidden shadow-card">
+        <!-- มุมมองการ์ดสำหรับมือถือและแท็บเล็ต (ไม่เบียด กดง่ายเป็นระเบียบ) -->
+        <div id="adminAppsMobileList" class="lg:hidden space-y-3"></div>
+
+        <!-- มุมมองตารางสำหรับคอมพิวเตอร์ (Desktop) -->
+        <div class="hidden lg:block rounded-2xl bg-white border border-blush-border overflow-hidden shadow-card">
           <div class="overflow-x-auto">
             <table class="w-full text-left text-sm">
               <thead class="bg-blush-card/80 text-crimson-900 text-xs uppercase font-bold">
@@ -821,17 +821,21 @@
       <div id="admin-tab-orders" class="hidden space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <h2 class="text-lg font-extrabold text-crimson-700">รายการคำสั่งซื้อ (Demo Orders)</h2>
+            <h2 class="text-base sm:text-lg font-extrabold text-crimson-700">รายการคำสั่งซื้อ (Demo Orders)</h2>
             <p class="text-xs text-crimson-900/65">ตรวจสลิปการโอนและปรับสถานะ “ส่งสำเร็จ” หรือ “ไม่สำเร็จ” ได้ทันทีในโหมด Demo</p>
           </div>
-          <select id="adminOrderFilter" onchange="renderAdminOrders()" class="px-3.5 py-2 rounded-xl border border-blush-border bg-white text-sm font-semibold text-crimson-900 focus:outline-none focus:ring-2 focus:ring-crimson-500">
+          <select id="adminOrderFilter" onchange="renderAdminOrders()" class="w-full sm:w-auto px-3.5 py-2.5 rounded-xl border border-blush-border bg-white text-sm font-semibold text-crimson-900 focus:outline-none focus:ring-2 focus:ring-crimson-500">
             <option value="ALL">แสดงทุกสถานะ</option>
             <option value="ส่งสำเร็จ">✅ ส่งสำเร็จ</option>
             <option value="ไม่สำเร็จ">❌ ไม่สำเร็จ</option>
           </select>
         </div>
 
-        <div class="rounded-2xl bg-white border border-blush-border overflow-hidden shadow-card">
+        <!-- มุมมองการ์ดสำหรับมือถือและแท็บเล็ต (จัดสัดส่วนชัดเจน ปุ่มไม่เบียด) -->
+        <div id="adminOrdersMobileList" class="lg:hidden space-y-3"></div>
+
+        <!-- มุมมองตารางสำหรับคอมพิวเตอร์ (Desktop) -->
+        <div class="hidden lg:block rounded-2xl bg-white border border-blush-border overflow-hidden shadow-card">
           <div class="overflow-x-auto">
             <table class="w-full text-left text-sm">
               <thead class="bg-blush-card/80 text-crimson-900 text-xs uppercase font-bold">
@@ -901,9 +905,9 @@
   <!-- ===================================================================== -->
   <!-- FOOTER (จุดเข้าสู่ระบบหลังบ้านใหม่ แทนแถบด้านบนสุด)                     -->
   <!-- ===================================================================== -->
-  <footer class="mt-8 border-t border-blush-border/80 bg-blush-card/35">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2.5 text-xs text-crimson-900/65">
-      <p class="text-center sm:text-left font-medium">
+  <footer class="mt-8 border-t border-blush-border/80 bg-blush-card/35 pb-28 sm:pb-6">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-5 pb-2 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-crimson-900/65">
+      <p class="text-center sm:text-left font-medium leading-relaxed">
         © ChaCha shop × วิทยาลัยเทคโนโลยีชลบุรี (Chonburi Technological College)
         <span class="hidden sm:inline">•</span>
         <span class="block sm:inline text-[11px] text-crimson-900/50">โหมดทดลองใช้งาน (Demo • ยังไม่เชื่อมฐานข้อมูลจริง)</span>
@@ -912,7 +916,7 @@
         id="footerAdminBtn"
         type="button"
         onclick="toggleAppMode()"
-        class="btn-bounce inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white hover:bg-blush-card border border-blush-border text-crimson-700 font-bold text-xs shadow-xs cursor-pointer"
+        class="btn-bounce inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white hover:bg-blush-card border border-blush-border text-crimson-700 font-bold text-xs shadow-xs cursor-pointer"
       >
         <span id="footerAdminIcon">🔐</span>
         <span id="footerAdminLabel">เข้าสู่ระบบหลังบ้าน (Admin)</span>
@@ -923,32 +927,32 @@
   <!-- ===================================================================== -->
   <!-- FLOATING MASCOT WIDGET (มาสคอตโปร่งใสขนาดใหญ่ขึ้น + บับเบิลสมดุลด้านบน) -->
   <!-- ===================================================================== -->
-  <div id="floatingMascotWidget" class="pointer-events-none fixed bottom-3 left-2.5 sm:bottom-5 sm:left-5 z-40 flex flex-col items-start gap-1.5 max-w-[235px] sm:max-w-[265px]">
+  <div id="floatingMascotWidget" class="pointer-events-none fixed bottom-2.5 left-2 sm:bottom-5 sm:left-5 z-40 flex flex-col items-start gap-1.5 max-w-[205px] sm:max-w-[265px]">
     <!-- บับเบิลข้อความทักทายจัดวางด้านบนตัวมาสคอตให้สมดุล สะอาดตา และไม่บังการ์ดด้านข้าง -->
-    <div id="floatingMascotBubbleBox" class="pointer-events-auto relative bg-white/95 backdrop-blur-md border border-crimson-200 rounded-2xl px-3.5 py-2.5 pr-8 shadow-lg animate-bubble">
+    <div id="floatingMascotBubbleBox" class="pointer-events-auto relative bg-white/95 backdrop-blur-md border border-crimson-200 rounded-2xl px-3 py-2 sm:px-3.5 sm:py-2.5 pr-8 shadow-lg animate-bubble">
       <button
         type="button"
         onclick="document.getElementById('floatingMascotBubbleBox').classList.add('hidden')"
-        class="absolute top-2 right-2 w-6 h-6 inline-flex items-center justify-center rounded-full bg-blush-card hover:bg-crimson-600 text-crimson-700 hover:text-white transition cursor-pointer"
+        class="absolute top-1.5 right-1.5 w-6 h-6 inline-flex items-center justify-center rounded-full bg-blush-card hover:bg-crimson-600 text-crimson-700 hover:text-white transition cursor-pointer"
         aria-label="ซ่อนข้อความมาสคอต"
       >
         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 6L18 18M18 6L6 18" />
         </svg>
       </button>
-      <p id="floatingMascotText" class="text-[11px] sm:text-xs font-extrabold text-crimson-700 leading-snug">
+      <p id="floatingMascotText" class="text-[10.5px] sm:text-xs font-extrabold text-crimson-700 leading-snug">
         Welcome to ChaCha shop! สนใจสินค้าตัวไหนจิ้มเลย 🎄✨
       </p>
-      <p class="text-[10px] text-crimson-900/50 mt-0.5 font-semibold">จิ้มที่น้องเพื่อเปลี่ยนข้อความ</p>
+      <p class="text-[9.5px] sm:text-[10px] text-crimson-900/50 mt-0.5 font-semibold">จิ้มที่น้องเพื่อเปลี่ยนข้อความ</p>
       <!-- หางชี้ลงมาหาน้องมาสคอต -->
-      <span aria-hidden="true" class="absolute -bottom-1.5 left-9 w-3 h-3 bg-white border-r border-b border-crimson-200 rotate-45"></span>
+      <span aria-hidden="true" class="absolute -bottom-1.5 left-7 sm:left-9 w-3 h-3 bg-white border-r border-b border-crimson-200 rotate-45"></span>
     </div>
 
-    <!-- รูปมาสคอตแบบโปร่งใส (ไม่มีกรอบวงกลม ขยายใหญ่ขึ้นให้สมดุล) -->
+    <!-- รูปมาสคอตแบบโปร่งใส (ไม่มีกรอบวงกลม ปรับขนาดให้พอดีบนมือถือและจอใหญ่) -->
     <button
       type="button"
       onclick="cycleMascotSpeech()"
-      class="pointer-events-auto btn-bounce relative group w-24 h-24 sm:w-32 sm:h-32 bg-transparent border-0 p-0 cursor-pointer shrink-0 animate-float-slow focus:outline-none"
+      class="pointer-events-auto btn-bounce relative group w-20 h-20 sm:w-28 sm:h-28 md:w-32 md:h-32 bg-transparent border-0 p-0 cursor-pointer shrink-0 animate-float-slow focus:outline-none"
       aria-label="ทักทายมาสคอต ChaCha Shop"
       title="จิ้มทักทายน้องมาสคอตได้เลย!"
     >
@@ -969,12 +973,12 @@
     id="musicToggleBtn"
     type="button"
     onclick="toggleBgMusic()"
-    class="btn-bounce fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-white/95 hover:bg-blush-card border-2 border-crimson-200 text-crimson-700 shadow-lg backdrop-blur-md cursor-pointer"
+    class="btn-bounce fixed bottom-3 right-3 sm:bottom-4 sm:right-4 z-40 inline-flex items-center gap-1.5 sm:gap-2 px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-full bg-white/95 hover:bg-blush-card border-2 border-crimson-200 text-crimson-700 shadow-lg backdrop-blur-md cursor-pointer"
     aria-label="เปิดหรือปิดเพลงพื้นหลัง"
     title="กดเพื่อเปิด/ปิดเพลงพื้นหลัง"
   >
-    <span id="musicToggleIcon" class="text-base leading-none">🎵</span>
-    <span id="musicToggleLabel" class="text-xs font-extrabold">เปิดเพลง</span>
+    <span id="musicToggleIcon" class="text-sm sm:text-base leading-none">🎵</span>
+    <span id="musicToggleLabel" class="text-[11px] sm:text-xs font-extrabold">เปิดเพลง</span>
   </button>
 
   <!-- ===================================================================== -->
@@ -2085,48 +2089,76 @@
      * 3. BRAND VISUAL BADGES & SVG ICONS HELPER (เข้าใจได้ทันทีว่าเป็นแอปอะไร)
      * =========================================================================
      */
+    const BRAND_IMAGE_URLS = {
+      netflix: {
+        url: 'https://i.postimg.cc/ncSQKhxx/2B32F363-A944-4AD5-825A-1B7FA0034EA2.png',
+        alt: 'Netflix'
+      },
+      disney: {
+        url: 'https://i.postimg.cc/9M24X4dq/9617EE4E-6783-4A5D-B832-2DB696A46AB3.png',
+        alt: 'Disney+'
+      },
+      canva: {
+        url: 'https://i.postimg.cc/zBqBZsNp/4A385076-827C-4DE0-B0E2-DF922137141A.png',
+        alt: 'Canva Pro'
+      },
+      ch3: {
+        url: 'https://i.postimg.cc/4ymXXZS9/C0214130-8501-41BB-BE00-0FF3448095FE.png',
+        alt: 'CH3+'
+      },
+      oned: {
+        url: 'https://i.postimg.cc/90RHvbDm/B983F1EB-E657-4CFA-AF91-367A347739DB.png',
+        alt: 'oneD'
+      },
+      trueid: {
+        url: 'https://i.postimg.cc/ZqbtT49W/B618FC14-121C-4DD6-9B25-04B527CAAC08.png',
+        alt: 'TrueID'
+      },
+      'hbo-ult': {
+        url: 'https://i.postimg.cc/QdsxTLB4/5E1BF5CF-6FD3-42B8-AD64-0BF5173F7204.png',
+        alt: 'HBO Max Ultimate'
+      }
+    };
+
     function getBrandVisual(brandKey, size = 'md') {
-      const sizeClasses = size === 'sm' ? 'w-11 h-11 text-xs' : size === 'lg' ? 'w-16 h-16 text-base' : 'w-14 h-14 text-sm';
+      const sizeClasses =
+        size === 'xs'
+          ? 'w-10 h-10 text-[10px] rounded-xl'
+          : size === 'sm'
+          ? 'w-11 h-11 text-xs rounded-2xl'
+          : size === 'lg'
+          ? 'w-16 h-16 text-base rounded-2xl'
+          : 'w-14 h-14 text-sm rounded-2xl';
+
+      // แสดงรูปสินค้าจริงสำหรับแอปที่มีการอัปเดตรูปภาพ (พร้อมภาพสำรองกรณีโหลดไม่ขึ้น)
+      const imgAsset = BRAND_IMAGE_URLS[brandKey];
+      if (imgAsset) {
+        const fallbackLabel = encodeURIComponent(imgAsset.alt);
+        return `
+          <div class="${sizeClasses} overflow-hidden bg-white border border-blush-border/90 shadow-xs shrink-0 select-none">
+            <img
+              src="${imgAsset.url}"
+              onerror="this.onerror=null;this.src='https://placehold.co/128x128/FCEBEF/A80D23?text=${fallbackLabel}';"
+              alt="${escapeHtml(imgAsset.alt)}"
+              class="w-full h-full object-cover block"
+              loading="lazy"
+            />
+          </div>
+        `;
+      }
+
       const brands = {
-        netflix: {
-          bg: 'bg-gradient-to-br from-[#1A1A1A] via-[#2B070B] to-[#B81D24]',
-          html: `<div class="flex flex-col items-center leading-none"><span class="font-black text-[#E50914] text-2xl tracking-tighter drop-shadow">N</span><span class="text-[8px] font-bold tracking-widest text-white/90 mt-0.5">NETFLIX</span></div>`
-        },
-        disney: {
-          bg: 'bg-gradient-to-br from-[#0A1E5E] via-[#113CCF] to-[#1CE7D1]',
-          html: `<div class="flex flex-col items-center leading-none"><span class="font-extrabold text-white text-base tracking-tight">Disney<span class="text-cyan-200">+</span></span><span class="text-[8px] text-cyan-100 mt-0.5">★ ★ ★</span></div>`
-        },
-        canva: {
-          bg: 'bg-gradient-to-br from-[#00C4CC] via-[#3B82F6] to-[#7D2AE8]',
-          html: `<div class="flex flex-col items-center leading-none"><span class="font-black italic text-white text-base">Canva</span><span class="text-[8px] font-bold bg-white/25 px-1.5 py-0.2 rounded-full text-white mt-0.5">PRO</span></div>`
-        },
-        ch3: {
-          bg: 'bg-gradient-to-br from-[#D90429] via-[#EF233C] to-[#FF6B8B]',
-          html: `<div class="flex flex-col items-center leading-none"><span class="font-black text-white text-lg tracking-tight">CH3+</span><span class="text-[8px] font-semibold text-white/90">DRAMA</span></div>`
-        },
-        oned: {
-          bg: 'bg-gradient-to-br from-[#1D3557] via-[#2563EB] to-[#38BDF8]',
-          html: `<div class="flex flex-col items-center leading-none"><span class="font-black text-white text-base tracking-tight">one<span class="text-sky-200">D</span></span><span class="text-[8px] font-semibold text-white/85">LIVE &amp; VOD</span></div>`
-        },
-        trueid: {
-          bg: 'bg-gradient-to-br from-[#990F22] via-[#E11D48] to-[#FB7185]',
-          html: `<div class="flex flex-col items-center leading-none"><span class="font-black text-white text-sm tracking-tight">TrueID</span><span class="text-[8px] font-bold text-amber-200 mt-0.5">PREMIUM</span></div>`
-        },
         'hbo-std': {
           bg: 'bg-gradient-to-br from-[#1E1B4B] via-[#3730A3] to-[#6366F1]',
-          html: `<div class="flex flex-col items-center leading-none"><span class="font-black text-white text-base tracking-wider">MAX</span><span class="text-[8px] font-bold bg-white/20 px-1.5 rounded text-indigo-100 mt-0.5">STD</span></div>`
-        },
-        'hbo-ult': {
-          bg: 'bg-gradient-to-br from-[#2E1065] via-[#6D28D9] to-[#D97706]',
-          html: `<div class="flex flex-col items-center leading-none"><span class="font-black text-white text-base tracking-wider">MAX</span><span class="text-[8px] font-extrabold bg-amber-400 text-purple-950 px-1.5 rounded mt-0.5">4K ULT</span></div>`
+          html: `<div class="flex flex-col items-center leading-none"><span class="font-black text-white ${size === 'xs' ? 'text-xs' : 'text-base'} tracking-wider">MAX</span><span class="${size === 'xs' ? 'text-[7px] px-1' : 'text-[8px] px-1.5'} font-bold bg-white/20 rounded text-indigo-100 mt-0.5">STD</span></div>`
         }
       };
 
       const b = brands[brandKey];
       if (!b) {
-        return `<div class="${sizeClasses} rounded-2xl app-icon-gradient text-white flex items-center justify-center shadow-sm shrink-0">${getIconSvg('spark', 'w-6 h-6')}</div>`;
+        return `<div class="${sizeClasses} app-icon-gradient text-white flex items-center justify-center shadow-xs shrink-0">${getIconSvg('spark', size === 'xs' ? 'w-5 h-5' : 'w-6 h-6')}</div>`;
       }
-      return `<div class="${sizeClasses} rounded-2xl ${b.bg} text-white flex items-center justify-center shadow-sm shrink-0 select-none">${b.html}</div>`;
+      return `<div class="${sizeClasses} ${b.bg} text-white flex items-center justify-center shadow-xs shrink-0 select-none">${b.html}</div>`;
     }
 
     function getAppMinPrice(app) {
@@ -2352,10 +2384,10 @@
               <button
                 type="button"
                 onclick="setHomeCategoryFilter('${escapeHtml(cat)}')"
-                class="btn-bounce px-3 py-1 rounded-full text-xs font-bold border transition cursor-pointer ${
+                class="btn-bounce px-2.5 py-0.5 sm:py-1 rounded-full text-[11px] font-bold border transition cursor-pointer ${
                   active
                     ? 'bg-crimson-600 text-white border-crimson-600 shadow-xs'
-                    : 'bg-blush-card/70 text-crimson-900 border-blush-border hover:bg-blush-hover'
+                    : 'bg-blush-card/55 text-crimson-900/80 border-blush-border/80 hover:bg-blush-hover/80'
                 }"
               >
                 ${label}
@@ -2365,7 +2397,7 @@
           .join('');
       }
 
-      // Home Categories Grid (Cards)
+      // Home Categories Grid (การ์ดจิ๋วแนวนอน สไตล์มินิมอลน่ารัก)
       const gridEl = document.getElementById('homeCategoriesGrid');
       if (gridEl) {
         const filteredApps = state.apps.filter(
@@ -2374,7 +2406,7 @@
 
         if (filteredApps.length === 0) {
           gridEl.innerHTML = `
-            <div class="col-span-2 rounded-2xl bg-blush-card/45 border border-blush-border p-6 text-center text-xs font-bold text-crimson-900/60">
+            <div class="col-span-full rounded-2xl bg-blush-card/45 border border-blush-border p-5 text-center text-xs font-bold text-crimson-900/60">
               ยังไม่มีสินค้าในหมวดหมู่นี้
             </div>
           `;
@@ -2384,31 +2416,31 @@
               const stock = getAppTotalStock(app);
               const available = isAppAvailable(app);
               const minPrice = getAppMinPrice(app);
-              const variantCount = app.variants ? app.variants.length : 1;
               return `
                 <button
                   type="button"
                   onclick="openAppDetailModal('${escapeHtml(app.id)}')"
-                  class="btn-bounce text-left rounded-2xl bg-blush-card/65 hover:bg-blush-hover/80 border border-blush-border p-3 sm:p-3.5 flex flex-col justify-between gap-2.5 transition cursor-pointer ${
-                    !available ? 'opacity-65' : ''
+                  class="btn-bounce group text-left rounded-2xl bg-blush-card/50 hover:bg-blush-hover/75 border border-blush-border/80 hover:border-crimson-200 p-2 sm:p-2.5 flex items-center gap-2.5 transition cursor-pointer ${
+                    !available ? 'opacity-60' : ''
                   }"
                 >
-                  <div class="flex items-start justify-between gap-2 w-full">
-                    ${getBrandVisual(app.brandKey, 'sm')}
-                    <span class="inline-flex items-center gap-1 text-[10px] font-extrabold px-2 py-0.5 rounded-full shrink-0 ${
-                      available
-                        ? 'bg-emerald-100 text-emerald-800'
-                        : 'bg-red-100 text-red-700'
-                    }">
-                      <span>●</span>
-                      <span>${available ? `เหลือ ${stock}` : 'หมด/ปิด'}</span>
-                    </span>
+                  <div class="relative shrink-0">
+                    ${getBrandVisual(app.brandKey, 'xs')}
+                    <span
+                      class="absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full ring-2 ring-white ${
+                        available ? 'bg-emerald-500' : 'bg-red-500'
+                      }"
+                      title="${available ? `พร้อมส่ง (${stock})` : 'หมด/ปิด'}"
+                    ></span>
                   </div>
-                  <div class="w-full min-w-0">
-                    <p class="font-extrabold text-xs sm:text-sm text-crimson-900 truncate">${escapeHtml(app.name)}</p>
-                    <div class="flex items-center justify-between gap-1 mt-1">
-                      <span class="text-xs font-extrabold text-crimson-600">เริ่ม ฿${formatNumber(minPrice)}</span>
-                      <span class="text-[10px] font-semibold text-crimson-900/55">${variantCount} แพ็กเกจ</span>
+                  <div class="min-w-0 flex-1 leading-tight">
+                    <p class="font-extrabold text-xs text-crimson-900 group-hover:text-crimson-700 truncate">${escapeHtml(app.name)}</p>
+                    <div class="flex items-center gap-1 mt-1 text-[10.5px]">
+                      <span class="font-extrabold text-crimson-600 shrink-0">฿${formatNumber(minPrice)}</span>
+                      <span class="text-crimson-900/30">•</span>
+                      <span class="font-semibold truncate ${available ? 'text-emerald-700' : 'text-red-600'}">
+                        ${available ? `เหลือ ${stock}` : 'หมด'}
+                      </span>
                     </div>
                   </div>
                 </button>
@@ -3379,55 +3411,123 @@
 
     function renderAdminApps() {
       const tbody = document.getElementById('adminAppsTableBody');
-      if (!tbody) return;
-      tbody.innerHTML = state.apps
-        .map(app => {
-          const totalStock = getAppTotalStock(app);
-          const variantCount = app.variants ? app.variants.length : 1;
-          const minPrice = getAppMinPrice(app);
-          return `
-            <tr class="hover:bg-blush-card/30">
-              <td class="py-3.5 px-4">
-                <div class="flex items-center gap-3">
-                  ${getBrandVisual(app.brandKey, 'sm')}
-                  <div>
-                    <p class="font-extrabold text-crimson-900">${escapeHtml(app.name)}</p>
-                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${
-                      app.source === 'MOCK' ? 'bg-blush-card text-crimson-700' : 'bg-amber-100 text-amber-900'
-                    }">${app.source === 'MOCK' ? 'Mock' : 'Demo ใหม่'}</span>
+      const mobileList = document.getElementById('adminAppsMobileList');
+
+      if (tbody) {
+        tbody.innerHTML = state.apps
+          .map(app => {
+            const totalStock = getAppTotalStock(app);
+            const variantCount = app.variants ? app.variants.length : 1;
+            const minPrice = getAppMinPrice(app);
+            return `
+              <tr class="hover:bg-blush-card/30">
+                <td class="py-3.5 px-4">
+                  <div class="flex items-center gap-3">
+                    ${getBrandVisual(app.brandKey, 'sm')}
+                    <div class="min-w-0">
+                      <p class="font-extrabold text-crimson-900 truncate">${escapeHtml(app.name)}</p>
+                      <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                        app.source === 'MOCK' ? 'bg-blush-card text-crimson-700' : 'bg-amber-100 text-amber-900'
+                      }">${app.source === 'MOCK' ? 'Mock' : 'Demo ใหม่'}</span>
+                    </div>
+                  </div>
+                </td>
+                <td class="py-3.5 px-4 font-semibold text-crimson-900/80">${escapeHtml(app.category)}</td>
+                <td class="py-3.5 px-4 font-extrabold text-crimson-600">฿${formatNumber(minPrice)}</td>
+                <td class="py-3.5 px-4">
+                  <button
+                    type="button"
+                    onclick="openStockManagerModal('${escapeHtml(app.id)}')"
+                    class="btn-bounce inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blush-card hover:bg-blush-hover text-crimson-700 font-extrabold text-xs cursor-pointer"
+                  >
+                    <span>📦 จัดการสต๊อก (${variantCount} ฟอร์ม • ${totalStock} ชิ้น)</span>
+                  </button>
+                </td>
+                <td class="py-3.5 px-4">
+                  <button
+                    type="button"
+                    onclick="toggleAppActive('${escapeHtml(app.id)}')"
+                    class="px-3 py-1 rounded-full text-xs font-extrabold cursor-pointer ${
+                      app.active ? 'bg-emerald-100 text-emerald-800 hover:bg-emerald-200' : 'bg-red-100 text-red-700 hover:bg-red-200'
+                    }"
+                  >
+                    ${app.active ? '● เปิดขาย' : '○ ปิดขาย'}
+                  </button>
+                </td>
+                <td class="py-3.5 px-4 text-right whitespace-nowrap space-x-1.5">
+                  <button type="button" onclick="openAppFormModal('${escapeHtml(app.id)}')" class="px-3 py-1.5 rounded-xl bg-white border border-blush-border hover:bg-blush-card text-xs font-bold text-crimson-900 cursor-pointer">แก้ไข</button>
+                  <button type="button" onclick="deleteAppConfirm('${escapeHtml(app.id)}')" class="px-3 py-1.5 rounded-xl bg-red-50 hover:bg-red-100 text-xs font-bold text-red-600 cursor-pointer">ลบ</button>
+                </td>
+              </tr>
+            `;
+          })
+          .join('');
+      }
+
+      // การ์ดจัดการสินค้าสำหรับมือถือและแท็บเล็ต (ไม่เบียด กดง่ายเป็นระเบียบ)
+      if (mobileList) {
+        mobileList.innerHTML = state.apps
+          .map(app => {
+            const totalStock = getAppTotalStock(app);
+            const variantCount = app.variants ? app.variants.length : 1;
+            const minPrice = getAppMinPrice(app);
+            return `
+              <div class="rounded-2xl bg-white border border-blush-border p-4 shadow-card space-y-3.5">
+                <div class="flex items-start justify-between gap-3">
+                  <div class="flex items-center gap-3 min-w-0">
+                    ${getBrandVisual(app.brandKey, 'sm')}
+                    <div class="min-w-0">
+                      <p class="font-extrabold text-sm text-crimson-900 truncate">${escapeHtml(app.name)}</p>
+                      <div class="flex items-center gap-1.5 flex-wrap mt-1">
+                        <span class="text-[10.5px] font-bold px-2 py-0.5 rounded-full bg-blush-card text-crimson-700">${escapeHtml(app.category)}</span>
+                        <span class="text-xs font-extrabold text-crimson-600">เริ่ม ฿${formatNumber(minPrice)}</span>
+                        <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                          app.source === 'MOCK' ? 'bg-crimson-50 text-crimson-700' : 'bg-amber-100 text-amber-900'
+                        }">${app.source === 'MOCK' ? 'Mock' : 'Demo ใหม่'}</span>
+                      </div>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onclick="toggleAppActive('${escapeHtml(app.id)}')"
+                    class="shrink-0 px-3 py-1.5 rounded-full text-[11px] font-extrabold cursor-pointer ${
+                      app.active ? 'bg-emerald-100 text-emerald-800' : 'bg-red-100 text-red-700'
+                    }"
+                  >
+                    ${app.active ? '● เปิดขาย' : '○ ปิดขาย'}
+                  </button>
+                </div>
+
+                <div class="space-y-2 pt-2.5 border-t border-blush-border/70">
+                  <button
+                    type="button"
+                    onclick="openStockManagerModal('${escapeHtml(app.id)}')"
+                    class="btn-bounce w-full py-2.5 px-3.5 rounded-xl bg-blush-card hover:bg-blush-hover text-crimson-700 font-extrabold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                  >
+                    <span>📦 จัดการสต๊อก (${variantCount} ฟอร์ม • คงเหลือ ${totalStock} ชิ้น)</span>
+                  </button>
+                  <div class="grid grid-cols-2 gap-2">
+                    <button
+                      type="button"
+                      onclick="openAppFormModal('${escapeHtml(app.id)}')"
+                      class="btn-bounce py-2 px-3 rounded-xl bg-white border border-blush-border hover:bg-blush-card text-xs font-bold text-crimson-900 cursor-pointer"
+                    >
+                      ✏️ แก้ไขข้อมูล
+                    </button>
+                    <button
+                      type="button"
+                      onclick="deleteAppConfirm('${escapeHtml(app.id)}')"
+                      class="btn-bounce py-2 px-3 rounded-xl bg-red-50 hover:bg-red-100 text-xs font-bold text-red-600 cursor-pointer"
+                    >
+                      🗑️ ลบสินค้า
+                    </button>
                   </div>
                 </div>
-              </td>
-              <td class="py-3.5 px-4 font-semibold text-crimson-900/80">${escapeHtml(app.category)}</td>
-              <td class="py-3.5 px-4 font-extrabold text-crimson-600">฿${formatNumber(minPrice)}</td>
-              <td class="py-3.5 px-4">
-                <button
-                  type="button"
-                  onclick="openStockManagerModal('${escapeHtml(app.id)}')"
-                  class="btn-bounce inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blush-card hover:bg-blush-hover text-crimson-700 font-extrabold text-xs cursor-pointer"
-                >
-                  <span>📦 จัดการสต๊อก (${variantCount} ฟอร์ม • ${totalStock} ชิ้น)</span>
-                </button>
-              </td>
-              <td class="py-3.5 px-4">
-                <button
-                  type="button"
-                  onclick="toggleAppActive('${escapeHtml(app.id)}')"
-                  class="px-3 py-1 rounded-full text-xs font-extrabold cursor-pointer ${
-                    app.active ? 'bg-emerald-100 text-emerald-800 hover:bg-emerald-200' : 'bg-red-100 text-red-700 hover:bg-red-200'
-                  }"
-                >
-                  ${app.active ? '● เปิดขาย' : '○ ปิดขาย'}
-                </button>
-              </td>
-              <td class="py-3.5 px-4 text-right whitespace-nowrap space-x-1.5">
-                <button type="button" onclick="openAppFormModal('${escapeHtml(app.id)}')" class="px-3 py-1.5 rounded-xl bg-white border border-blush-border hover:bg-blush-card text-xs font-bold text-crimson-900 cursor-pointer">แก้ไข</button>
-                <button type="button" onclick="deleteAppConfirm('${escapeHtml(app.id)}')" class="px-3 py-1.5 rounded-xl bg-red-50 hover:bg-red-100 text-xs font-bold text-red-600 cursor-pointer">ลบ</button>
-              </td>
-            </tr>
-          `;
-        })
-        .join('');
+              </div>
+            `;
+          })
+          .join('');
+      }
     }
 
     function toggleAppActive(appId) {
@@ -3704,71 +3804,132 @@
     // ADMIN ORDERS + SLIP VIEWER
     function renderAdminOrders() {
       const tbody = document.getElementById('adminOrdersTableBody');
-      if (!tbody) return;
+      const mobileList = document.getElementById('adminOrdersMobileList');
       const filter = document.getElementById('adminOrderFilter')?.value || 'ALL';
       const filtered = state.orders.filter(o => {
         const dStatus = o.deliveryStatus || 'ส่งสำเร็จ';
         return filter === 'ALL' || dStatus === filter;
       });
 
-      if (filtered.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="6" class="py-8 text-center text-xs font-bold text-crimson-900/55">ไม่พบรายการคำสั่งซื้อ</td></tr>`;
-        return;
+      if (tbody) {
+        if (filtered.length === 0) {
+          tbody.innerHTML = `<tr><td colspan="6" class="py-8 text-center text-xs font-bold text-crimson-900/55">ไม่พบรายการคำสั่งซื้อ</td></tr>`;
+        } else {
+          tbody.innerHTML = filtered
+            .map(order => {
+              const dStatus = order.deliveryStatus || 'ส่งสำเร็จ';
+              const isSuccess = dStatus === 'ส่งสำเร็จ';
+              return `
+                <tr class="hover:bg-blush-card/30">
+                  <td class="py-3.5 px-4 whitespace-nowrap">
+                    <p class="font-extrabold text-crimson-700 text-xs">${escapeHtml(order.id)}</p>
+                    <p class="text-[11px] text-crimson-900/55">${escapeHtml(order.timeLabel)}</p>
+                  </td>
+                  <td class="py-3.5 px-4">
+                    <p class="font-bold text-crimson-900 text-xs sm:text-sm">${escapeHtml(order.itemsSummary || order.appName)}</p>
+                  </td>
+                  <td class="py-3.5 px-4">
+                    <p class="font-bold text-crimson-900 text-xs">${escapeHtml(order.customerName)}</p>
+                    <p class="text-[11px] text-crimson-900/60">${escapeHtml(order.contact || '-')}</p>
+                  </td>
+                  <td class="py-3.5 px-4 font-extrabold text-crimson-600 whitespace-nowrap">฿${formatNumber(order.amount)}</td>
+                  <td class="py-3.5 px-4 whitespace-nowrap">
+                    <button
+                      type="button"
+                      onclick="openSlipViewerModal('${escapeHtml(order.id)}')"
+                      class="btn-bounce px-3 py-1.5 rounded-xl bg-blush-card hover:bg-blush-hover text-crimson-700 text-xs font-extrabold cursor-pointer"
+                    >
+                      🧾 ดูสลิป
+                    </button>
+                  </td>
+                  <td class="py-3.5 px-4 whitespace-nowrap">
+                    <div class="inline-flex items-center gap-1.5">
+                      <button
+                        type="button"
+                        onclick="updateOrderDeliveryStatus('${escapeHtml(order.id)}', 'ส่งสำเร็จ')"
+                        class="px-2.5 py-1 rounded-full text-xs font-extrabold cursor-pointer transition ${
+                          isSuccess ? 'bg-emerald-600 text-white shadow-xs' : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'
+                        }"
+                      >
+                        ✅ ส่งสำเร็จ
+                      </button>
+                      <button
+                        type="button"
+                        onclick="updateOrderDeliveryStatus('${escapeHtml(order.id)}', 'ไม่สำเร็จ')"
+                        class="px-2.5 py-1 rounded-full text-xs font-extrabold cursor-pointer transition ${
+                          !isSuccess ? 'bg-red-600 text-white shadow-xs' : 'bg-red-50 text-red-700 hover:bg-red-100'
+                        }"
+                      >
+                        ❌ ไม่สำเร็จ
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              `;
+            })
+            .join('');
+        }
       }
 
-      tbody.innerHTML = filtered
-        .map(order => {
-          const dStatus = order.deliveryStatus || 'ส่งสำเร็จ';
-          const isSuccess = dStatus === 'ส่งสำเร็จ';
-          return `
-            <tr class="hover:bg-blush-card/30">
-              <td class="py-3.5 px-4 whitespace-nowrap">
-                <p class="font-extrabold text-crimson-700 text-xs">${escapeHtml(order.id)}</p>
-                <p class="text-[11px] text-crimson-900/55">${escapeHtml(order.timeLabel)}</p>
-              </td>
-              <td class="py-3.5 px-4">
-                <p class="font-bold text-crimson-900 text-xs sm:text-sm">${escapeHtml(order.itemsSummary || order.appName)}</p>
-              </td>
-              <td class="py-3.5 px-4">
-                <p class="font-bold text-crimson-900 text-xs">${escapeHtml(order.customerName)}</p>
-                <p class="text-[11px] text-crimson-900/60">${escapeHtml(order.contact || '-')}</p>
-              </td>
-              <td class="py-3.5 px-4 font-extrabold text-crimson-600 whitespace-nowrap">฿${formatNumber(order.amount)}</td>
-              <td class="py-3.5 px-4 whitespace-nowrap">
-                <button
-                  type="button"
-                  onclick="openSlipViewerModal('${escapeHtml(order.id)}')"
-                  class="btn-bounce px-3 py-1.5 rounded-xl bg-blush-card hover:bg-blush-hover text-crimson-700 text-xs font-extrabold cursor-pointer"
-                >
-                  🧾 ดูสลิป
-                </button>
-              </td>
-              <td class="py-3.5 px-4 whitespace-nowrap">
-                <div class="inline-flex items-center gap-1.5">
-                  <button
-                    type="button"
-                    onclick="updateOrderDeliveryStatus('${escapeHtml(order.id)}', 'ส่งสำเร็จ')"
-                    class="px-2.5 py-1 rounded-full text-xs font-extrabold cursor-pointer transition ${
-                      isSuccess ? 'bg-emerald-600 text-white shadow-xs' : 'bg-emerald-50 text-emerald-700 hover:bg-emerald-100'
-                    }"
-                  >
-                    ✅ ส่งสำเร็จ
-                  </button>
-                  <button
-                    type="button"
-                    onclick="updateOrderDeliveryStatus('${escapeHtml(order.id)}', 'ไม่สำเร็จ')"
-                    class="px-2.5 py-1 rounded-full text-xs font-extrabold cursor-pointer transition ${
-                      !isSuccess ? 'bg-red-600 text-white shadow-xs' : 'bg-red-50 text-red-700 hover:bg-red-100'
-                    }"
-                  >
-                    ❌ ไม่สำเร็จ
-                  </button>
+      // การ์ดรายการออเดอร์สำหรับมือถือและแท็บเล็ต (ไม่เบียด กดดูสลิปและเปลี่ยนสถานะได้สะดวก)
+      if (mobileList) {
+        if (filtered.length === 0) {
+          mobileList.innerHTML = `<div class="rounded-2xl bg-white border border-blush-border p-8 text-center text-xs font-bold text-crimson-900/55">ไม่พบรายการคำสั่งซื้อ</div>`;
+        } else {
+          mobileList.innerHTML = filtered
+            .map(order => {
+              const dStatus = order.deliveryStatus || 'ส่งสำเร็จ';
+              const isSuccess = dStatus === 'ส่งสำเร็จ';
+              return `
+                <div class="rounded-2xl bg-white border border-blush-border p-4 shadow-card space-y-3">
+                  <div class="flex items-start justify-between gap-2">
+                    <div class="min-w-0">
+                      <p class="font-extrabold text-crimson-700 text-xs">#${escapeHtml(order.id)}</p>
+                      <p class="text-[11px] text-crimson-900/55">${escapeHtml(order.timeLabel)}</p>
+                    </div>
+                    <p class="font-extrabold text-base text-crimson-600 shrink-0">฿${formatNumber(order.amount)}</p>
+                  </div>
+
+                  <div class="rounded-xl bg-blush-card/45 border border-blush-border/70 p-3 space-y-1">
+                    <p class="font-bold text-crimson-900 text-xs leading-snug">${escapeHtml(order.itemsSummary || order.appName)}</p>
+                    <p class="text-[11px] text-crimson-900/70">👤 ${escapeHtml(order.customerName)} • ${escapeHtml(order.contact || '-')}</p>
+                  </div>
+
+                  <div class="space-y-2 pt-1">
+                    <button
+                      type="button"
+                      onclick="openSlipViewerModal('${escapeHtml(order.id)}')"
+                      class="btn-bounce w-full py-2.5 px-3 rounded-xl bg-blush-card hover:bg-blush-hover text-crimson-700 text-xs font-extrabold cursor-pointer"
+                    >
+                      🧾 ดูสลิปการโอน
+                    </button>
+                    <div class="grid grid-cols-2 gap-2">
+                      <button
+                        type="button"
+                        onclick="updateOrderDeliveryStatus('${escapeHtml(order.id)}', 'ส่งสำเร็จ')"
+                        class="btn-bounce py-2 px-3 rounded-xl text-xs font-extrabold cursor-pointer transition ${
+                          isSuccess ? 'bg-emerald-600 text-white shadow-xs' : 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+                        }"
+                      >
+                        ✅ ส่งสำเร็จ
+                      </button>
+                      <button
+                        type="button"
+                        onclick="updateOrderDeliveryStatus('${escapeHtml(order.id)}', 'ไม่สำเร็จ')"
+                        class="btn-bounce py-2 px-3 rounded-xl text-xs font-extrabold cursor-pointer transition ${
+                          !isSuccess ? 'bg-red-600 text-white shadow-xs' : 'bg-red-50 text-red-700 border border-red-200'
+                        }"
+                      >
+                        ❌ ไม่สำเร็จ
+                      </button>
+                    </div>
+                  </div>
                 </div>
-              </td>
-            </tr>
-          `;
-        })
-        .join('');
+              `;
+            })
+            .join('');
+        }
+      }
     }
 
     function updateOrderDeliveryStatus(orderId, newStatus) {
